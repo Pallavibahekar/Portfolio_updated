@@ -71,7 +71,7 @@ export const experience = [
   {
     company: "PropertyGuru",
     role: "Software Development Engineer",
-    period: "Nov 2025 – 2026",
+    period: "Nov 2025 – Nov 26",
     location: "Bangalore, India",
     type: "Full-time",
     color: "from-green-500 to-teal-500",
@@ -450,7 +450,7 @@ export const chatbotKnowledge = [
       "pg",
     ],
     response:
-      "Pallavi currently works as a **Software Development Engineer at PropertyGuru** 🏠 (Nov 2025 – 2026, Bangalore).\n\nWhat she does:\n• Built a shared, cached profile service unifying agent-profile access across marketplace products — 30% fewer redundant profile requests\n• Built a high-throughput migration service syncing heterogeneous sources into Elasticsearch at **50K records/minute** with zero-downtime migrations\n• Automated shortlist cleanup and listing-expiry notifications with production cron jobs (load testing, dry-run validation, duplicate-send safeguards) — 20% less manual effort\n• Built an LLM-powered Node.js upgrade agent that detects breaking changes and generates targeted patches\n• Delivered 10+ production fixes and removed an obsolete ~10 GB table\n• Stack: Node.js, Elasticsearch, AWS, CloudWatch",
+      "Pallavi works as a **Software Development Engineer at PropertyGuru** 🏠 (Nov 2025 – Nov 26, Bangalore).\n\nWhat she does:\n• Built a shared, cached profile service unifying agent-profile access across marketplace products — 30% fewer redundant profile requests\n• Built a high-throughput migration service syncing heterogeneous sources into Elasticsearch at **50K records/minute** with zero-downtime migrations\n• Automated shortlist cleanup and listing-expiry notifications with production cron jobs (load testing, dry-run validation, duplicate-send safeguards) — 20% less manual effort\n• Built an LLM-powered Node.js upgrade agent that detects breaking changes and generates targeted patches\n• Delivered 10+ production fixes and removed an obsolete ~10 GB table\n• Stack: Node.js, Elasticsearch, AWS, CloudWatch",
   },
   {
     keywords: [
@@ -1389,6 +1389,6 @@ export const chatbotKnowledge = [
       "career",
     ],
     response:
-      "**Pallavi's Experience:**\n\n🟢 **PropertyGuru** — SDE (Nov 2025–2026)\n   Node.js, Elasticsearch, AWS | profile service, 50K rec/min migration, LLM upgrade agent\n\n🔵 **Google** — SDE Intern (Jan–July 2025)\n   Java, gRPC, Spanner | Hard Bundles framework\n\n🟠 **Amazon** — SDE Intern (May–July 2024)\n   Java, TypeScript, CloudWatch | Alexa AACS rule metrics\n\nAsk me about any specific company for deeper details!",
+      "**Pallavi's Experience:**\n\n🟢 **PropertyGuru** — SDE (Nov 2025–Nov 26)\n   Node.js, Elasticsearch, AWS | profile service, 50K rec/min migration, LLM upgrade agent\n\n🔵 **Google** — SDE Intern (Jan–July 2025)\n   Java, gRPC, Spanner | Hard Bundles framework\n\n🟠 **Amazon** — SDE Intern (May–July 2024)\n   Java, TypeScript, CloudWatch | Alexa AACS rule metrics\n\nAsk me about any specific company for deeper details!",
   },
 ];
